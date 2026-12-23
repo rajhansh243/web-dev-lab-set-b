@@ -1,0 +1,139 @@
+/* External stylesheet for Practical 3: Responsive College Course Page */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #eef4fa;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.header {
+  background-color: #0f2a4a;
+  color: #ffffff;
+  padding: 1.5rem 1rem;
+  border-bottom: 4px solid #38bdf8;
+}
+
+/* Flexbox arranges the title and navigation links cleanly */
+.header-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header h1 {
+  font-size: 1.7rem;
+}
+
+.header p {
+  color: #cbd5e1;
+  font-size: 0.92rem;
+}
+
+.nav {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #38bdf8;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Hover pseudo-class for navigation links */
+.nav a:hover {
+  background-color: #38bdf8;
+  color: #0f2a4a;
+}
+
+.container {
+  max-width: 980px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.section-heading {
+  font-size: 1.35rem;
+  color: #0f2a4a;
+  margin-bottom: 1.25rem;
+}
+
+/* CSS Grid lays out course sections in two columns on desktop */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.course-card {
+  width: 100%;
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  margin: 0;
+  padding: 1.35rem;
+  transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Hover pseudo-class changes appearance of each course section */
+.course-card:hover {
+  border-color: #1d4ed8;
+  background-color: #f8fbff;
+  transform: translateY(-3px);
+}
+
+.course-card h3 {
+  color: #0f2a4a;
+  margin-bottom: 0.5rem;
+}
+
+.course-card p {
+  color: #334155;
+  margin-bottom: 0.65rem;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: #1d4ed8;
+  margin-bottom: 0;
+}
+
+.footer {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  margin-top: 2rem;
+  border-top: 1px solid #cbd5e1;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.footer a {
+  color: #1d4ed8;
+}
+
+/* Mobile media query stacks the layout into one column */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
