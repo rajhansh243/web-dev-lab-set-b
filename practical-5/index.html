@@ -1,0 +1,157 @@
+<!--
+  Purpose: Practical 5 (Unit 5: Web Hosting and Deployment)
+  College event website (TechSpark 2027) using organized folders (css/, images/),
+  original SVG assets, event details, schedule, contact info, and a section
+  linking to the other four lab practicals.
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechSpark 2027 | College Event Website</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a class="brand" href="#top">TechSpark 2027</a>
+        <div class="nav-links">
+          <a href="#details">Details</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#practicals">Other Practicals</a>
+          <a href="#contact">Contact</a>
+          <a href="../index.html">Lab Home</a>
+        </div>
+      </div>
+    </nav>
+
+    <header id="top" class="hero">
+      <img
+        src="images/techspark-banner.svg"
+        alt="TechSpark 2027 banner with glowing amber spark and circuit lines"
+        width="800"
+        height="260"
+        class="banner-img"
+      />
+      <h1>TechSpark 2027</h1>
+      <p>A one-day college technology festival for curious builders and learners.</p>
+      <a class="cta-btn" href="../practical-2/index.html">Register Now (Practical 2)</a>
+    </header>
+
+    <main class="container">
+      <section id="details" class="card info-flex">
+        <img
+          src="images/campus-stage.svg"
+          alt="Illustration of an auditorium stage and screen"
+          width="110"
+          height="110"
+          class="venue-icon"
+        />
+        <div>
+          <h2>Event Details</h2>
+          <p><strong>Event Name:</strong> TechSpark 2027</p>
+          <p><strong>Date:</strong> Friday, 12 February 2027</p>
+          <p>
+            <strong>Venue:</strong> Main Auditorium, Rungta International Skills
+            University, Bhilai
+          </p>
+          <p class="sample-note">
+            Sample event created for the Web Development Lab practical. Not an
+            official university announcement.
+          </p>
+        </div>
+      </section>
+
+      <section id="schedule" class="card">
+        <h2>Event Schedule</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Activity</th>
+                <th scope="col">Location</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>10:00 AM</td>
+                <td>Opening Ceremony</td>
+                <td>Main Auditorium</td>
+              </tr>
+              <tr>
+                <td>10:30 AM</td>
+                <td>Coding Contest</td>
+                <td>Computer Lab A</td>
+              </tr>
+              <tr>
+                <td>1:00 PM</td>
+                <td>Lunch Break</td>
+                <td>Campus Cafeteria</td>
+              </tr>
+              <tr>
+                <td>2:00 PM</td>
+                <td>Web Design Challenge</td>
+                <td>Computer Lab B</td>
+              </tr>
+              <tr>
+                <td>4:00 PM</td>
+                <td>Prize Distribution</td>
+                <td>Main Auditorium</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section linking directly to the other 4 practicals in this repository -->
+      <section id="practicals" class="card">
+        <h2>Other Lab Practicals</h2>
+        <p class="section-intro">
+          Explore the other four practicals completed for Web Development
+          Laboratory (RU-100-01-00002-V2, Set B):
+        </p>
+        <div class="practical-grid">
+          <a class="practical-link" href="../practical-1/index.html">
+            <span class="p-tag">Unit 1</span>
+            <h3>Practical 1: Travel Page</h3>
+            <p>HTML5 webpage about Jaipur with headings, list, and formatting.</p>
+          </a>
+          <a class="practical-link" href="../practical-2/index.html">
+            <span class="p-tag">Unit 2</span>
+            <h3>Practical 2: Event Form</h3>
+            <p>Online registration form with HTML5 validation and buttons.</p>
+          </a>
+          <a class="practical-link" href="../practical-3/index.html">
+            <span class="p-tag">Unit 3</span>
+            <h3>Practical 3: Course Page</h3>
+            <p>Responsive layout styled with external CSS Grid and hover effects.</p>
+          </a>
+          <a class="practical-link" href="../practical-4/index.html">
+            <span class="p-tag">Unit 4</span>
+            <h3>Practical 4: Calculator</h3>
+            <p>Interactive JavaScript calculator with DOM output and checks.</p>
+          </a>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact Details</h2>
+        <p><strong>Student Coordinator:</strong> Rajhans Kumar (Sample)</p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:techspark@example.com">techspark@example.com</a>
+        </p>
+        <p><strong>Help Desk:</strong> Room 101, Block A (9:30 AM &ndash; 4:30 PM)</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        TechSpark 2027 &middot; Web Development Lab (Set B) &middot;
+        <a href="../index.html">Back to Lab Home</a>
+      </p>
+    </footer>
+  </body>
+</html>
