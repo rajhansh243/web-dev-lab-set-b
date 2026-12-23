@@ -1,0 +1,78 @@
+<!--
+  Purpose: Practical 3 (Unit 3: CSS)
+  Responsive college course page demonstrating external CSS, Grid/Flexbox layout,
+  borders/margins/padding, hover pseudo-class effects, and a mobile media query.
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B.Tech CSE Course Page | Responsive Layout</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <div>
+          <h1>Web Development Course</h1>
+          <p>Course Code: RU-100-01-00002-V2 &middot; Semester 1</p>
+        </div>
+        <nav class="nav" aria-label="Page navigation">
+          <a href="#modules">Modules</a>
+          <a href="../index.html">All Practicals</a>
+          <a href="../practical-5/index.html">TechSpark 2027</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h2 id="modules" class="section-heading">Course Information Sections</h2>
+
+      <div class="course-grid">
+        <section class="course-card">
+          <h3>1. HTML5 &amp; Semantic Structure</h3>
+          <p>
+            Learn how to build clear web pages using headings, paragraphs,
+            lists, links, images, tables, and accessible HTML5 forms.
+          </p>
+          <p class="meta"><strong>Duration:</strong> 3 Weeks</p>
+        </section>
+
+        <section class="course-card">
+          <h3>2. CSS3 &amp; Responsive Design</h3>
+          <p>
+            Style websites with external stylesheets, colours, fonts, the box
+            model, CSS Grid, Flexbox, hover states, and mobile media queries.
+          </p>
+          <p class="meta"><strong>Duration:</strong> 4 Weeks</p>
+        </section>
+
+        <section class="course-card">
+          <h3>3. JavaScript Fundamentals</h3>
+          <p>
+            Add interactivity using variables, functions, conditionals, event
+            listeners, and DOM manipulation for dynamic page updates.
+          </p>
+          <p class="meta"><strong>Duration:</strong> 4 Weeks</p>
+        </section>
+
+        <section class="course-card">
+          <h3>4. Web Hosting &amp; GitHub Pages</h3>
+          <p>
+            Organize project folders, commit code cleanly to GitHub, and deploy
+            static websites live using GitHub Pages.
+          </p>
+          <p class="meta"><strong>Duration:</strong> 2 Weeks</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Rungta International Skills University, Bhilai &middot;
+        <a href="../practical-2/index.html">Register for TechSpark 2027</a>
+      </p>
+    </footer>
+  </body>
+</html>
