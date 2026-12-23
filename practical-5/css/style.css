@@ -1,0 +1,234 @@
+/* External stylesheet for Practical 5: TechSpark 2027 College Event Website */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.navbar {
+  background-color: #0f2a4a;
+  color: #ffffff;
+  border-bottom: 3px solid #f59e0b;
+}
+
+.nav-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0.85rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.brand {
+  color: #f59e0b;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.94rem;
+}
+
+.nav-links a:hover {
+  color: #f59e0b;
+}
+
+.hero {
+  max-width: 960px;
+  margin: 1.5rem auto 0;
+  padding: 0 1rem 1rem;
+  text-align: center;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 1rem;
+  border: 1px solid #cbd5e1;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  color: #0f2a4a;
+  margin-bottom: 0.35rem;
+}
+
+.hero p {
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.cta-btn:hover {
+  background-color: #1e40af;
+}
+
+.container {
+  max-width: 960px;
+  margin: 1rem auto 2rem;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1.35rem;
+}
+
+.card h2 {
+  color: #0f2a4a;
+  margin-bottom: 0.75rem;
+  font-size: 1.35rem;
+}
+
+.info-flex {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.venue-icon {
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.sample-note {
+  margin-top: 0.5rem;
+  font-size: 0.88rem;
+  color: #64748b;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background-color: #eef4fa;
+  color: #0f2a4a;
+}
+
+.section-intro {
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+/* Grid for links to Practicals 1 to 4 */
+.practical-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+}
+
+.practical-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.95rem 1rem;
+  background-color: #f8fbff;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.practical-link:hover {
+  border-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.p-tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #1d4ed8;
+  margin-bottom: 0.25rem;
+}
+
+.practical-link h3 {
+  font-size: 1.05rem;
+  color: #0f2a4a;
+  margin-bottom: 0.25rem;
+}
+
+.practical-link p {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+#contact a {
+  color: #1d4ed8;
+}
+
+.footer {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  border-top: 1px solid #cbd5e1;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .info-flex {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .practical-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.65rem;
+  }
+}
