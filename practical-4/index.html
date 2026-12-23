@@ -1,0 +1,59 @@
+<!--
+  Purpose: Practical 4 (Unit 4: JavaScript Fundamentals)
+  Interactive simple calculator with two number inputs, four operation buttons,
+  separate JS functions, addEventListener(), empty/divide-by-zero checks, and DOM output.
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Calculator | JavaScript Practical</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator-card">
+      <p class="nav-links">
+        <a href="../index.html">&larr; All Practicals</a> |
+        <a href="../practical-5/index.html">TechSpark 2027</a>
+      </p>
+
+      <h1>Simple Calculator</h1>
+      <p class="subtitle">Enter two numbers and choose an operation.</p>
+
+      <div class="input-group">
+        <label for="num1">First Number</label>
+        <input
+          type="number"
+          id="num1"
+          placeholder="e.g. 12"
+          step="any"
+        />
+      </div>
+
+      <div class="input-group">
+        <label for="num2">Second Number</label>
+        <input
+          type="number"
+          id="num2"
+          placeholder="e.g. 4"
+          step="any"
+        />
+      </div>
+
+      <div class="button-grid">
+        <button type="button" id="addBtn">Add (+)</button>
+        <button type="button" id="subBtn">Subtract (&minus;)</button>
+        <button type="button" id="mulBtn">Multiply (&times;)</button>
+        <button type="button" id="divBtn">Divide (&divide;)</button>
+      </div>
+
+      <div class="result-box" aria-live="polite">
+        <span class="result-label">Result:</span>
+        <p id="resultOutput">Enter numbers above to calculate.</p>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
